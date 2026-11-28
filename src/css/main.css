@@ -1,0 +1,10 @@
+@import './tokens.css';
+@import './base.css';
+@import './shell.css';
+@import './hero.css';
+@import './sections.css';
+@import './bench.css';
+@import './lab.css';
+
+/* theme switch: let the JS-driven clip-path reveal do the work */
+::view-transition-old(root), ::view-transition-new(root) { animation: none; mix-blend-mode: normal; }

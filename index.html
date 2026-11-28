@@ -1,0 +1,367 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mustapha Fathiu — Software Engineer</title>
+<meta name="description" content="Mustapha Fathiu is a software engineer building complete systems: interfaces, edge routing, data and auth. Backend roots in C# and .NET; now across the stack with React, TypeScript, Cloudflare Workers and PostgreSQL.">
+<link rel="canonical" href="https://fathiu.com/">
+<meta name="author" content="Mustapha Fathiu">
+<meta name="theme-color" content="#0b0c0e" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#0b0c0e">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://fathiu.com/">
+<meta property="og:title" content="Mustapha Fathiu — Software Engineer">
+<meta property="og:description" content="Complete systems: the interface, and the routing, data and auth underneath it. Work, an annotated workbench, and architecture you can trace.">
+<meta property="og:image" content="https://fathiu.com/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
+<script>
+  /* Runs before first paint: theme + motion preference, no flash. */
+  (function () {
+    var d = document.documentElement, t = null, m = null;
+    try { t = localStorage.getItem('theme'); m = localStorage.getItem('motion'); } catch (e) {}
+    if (t === 'light' || t === 'dark') d.setAttribute('data-theme', t);
+    if (m === 'reduce') d.classList.add('reduce-motion');
+    d.classList.add('js');
+  })();
+</script>
+<!--CSS-->
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Mustapha Fathiu","jobTitle":"Software Engineer","url":"https://fathiu.com","email":"mailto:bjmustapha48@gmail.com","sameAs":["https://github.com/bolaji0","https://ng.linkedin.com/in/mustapha-fathiu-7a85a422b"],"alumniOf":{"@type":"CollegeOrUniversity","name":"Nile University of Nigeria"},"knowsAbout":["Software engineering","C#",".NET","TypeScript","React","Cloudflare Workers","PostgreSQL","System architecture"]}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav" id="nav">
+  <div class="wrap nav__in">
+    <a class="brand" href="#index" aria-label="Mustapha Fathiu — back to top">
+      <span class="brand__mark">MF<i>/</i></span>
+      <span class="crumb" aria-hidden="true"><span class="crumb__host">fathiu.com/</span><span class="crumb__path" id="crumb">index</span></span>
+    </a>
+    <nav class="nav__links" aria-label="Sections">
+      <a href="#work"><span>01</span>Work</a>
+      <a href="#bench"><span>02</span>Bench</a>
+      <a href="#lab"><span>03</span>Lab</a>
+      <a href="#signal"><span>04</span>Signal</a>
+      <a href="#record"><span>05</span>Record</a>
+      <a href="#contact"><span>06</span>Contact</a>
+    </nav>
+    <div class="nav__actions">
+      <button class="icon-btn nav__cmd" type="button" data-open-palette aria-label="Open command palette (Ctrl or Command + K)">
+        <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><path d="M2 4.5 5.5 8 2 11.5M8 12h6"/></svg>
+        <span class="cmd-label"><span class="mod-key">Ctrl</span> K</span>
+      </button>
+      <button class="icon-btn" type="button" id="themeBtn" aria-label="Switch to light theme">
+        <svg class="theme-ico" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6" fill="none" stroke="currentColor" stroke-width="1.3"/><path d="M8 2a6 6 0 0 1 0 12z" fill="currentColor"/></svg>
+      </button>
+      <button class="icon-btn nav__menu" type="button" id="menuBtn" aria-expanded="false" aria-controls="sheet" aria-label="Open menu">
+        <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><path d="M2 5h12M2 11h12"/></svg>
+      </button>
+    </div>
+  </div>
+  <div class="progress" id="progress" aria-hidden="true"></div>
+</header>
+
+<div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-label="Menu">
+  <button class="icon-btn sheet__close" type="button" id="sheetClose" aria-label="Close menu">
+    <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><path d="m3 3 10 10M13 3 3 13"/></svg>
+  </button>
+  <ol>
+    <li><a href="#index"><span>00</span>Index</a></li>
+    <li><a href="#work"><span>01</span>Work</a></li>
+    <li><a href="#bench"><span>02</span>Bench</a></li>
+    <li><a href="#lab"><span>03</span>Architecture Lab</a></li>
+    <li><a href="#signal"><span>04</span>Signal</a></li>
+    <li><a href="#record"><span>05</span>Record</a></li>
+    <li><a href="#principles"><span>06</span>Principles</a></li>
+    <li><a href="#contact"><span>07</span>Contact</a></li>
+  </ol>
+  <div class="sheet__foot">
+    <button class="btn" type="button" data-open-palette>Command palette</button>
+    <a class="btn" href="mailto:bjmustapha48@gmail.com">Email</a>
+    <a class="btn" href="https://github.com/bolaji0" rel="noopener" target="_blank">GitHub</a>
+  </div>
+</div>
+
+<main id="main">
+
+<!-- ================================================================ HERO -->
+<section class="hero" id="index" data-path="index" aria-labelledby="hero-title">
+  <div class="wrap hero__layer" id="heroLayer">
+    <div class="hero__grid">
+      <div class="hero__meta">
+        <span class="label" data-bp="span.label"><span class="status-dot" aria-hidden="true"></span><b>Available</b> — remote roles &amp; contract work</span>
+        <span class="label" data-bp="time"><b>Nigeria</b> · <time id="clock" aria-label="Local time in Nigeria">--:--</time> WAT</span>
+      </div>
+
+      <h1 class="hero__name" id="hero-title" data-bp="h1">
+        <span class="sr-only">Mustapha Fathiu, Software Engineer</span>
+        <span class="n1" aria-hidden="true"><span class="ch" style="--i:0">M</span><span class="ch" style="--i:1">U</span><span class="ch" style="--i:2">S</span><span class="ch" style="--i:3">T</span><span class="ch" style="--i:4">A</span><span class="ch" style="--i:5">P</span><span class="ch" style="--i:6">H</span><span class="ch" style="--i:7">A</span></span>
+        <span class="n2" aria-hidden="true"><span class="role" data-bp="span.role">Software<br>Engineer</span><span class="word"><span class="ch" style="--i:8">F</span><span class="ch" style="--i:9">A</span><span class="ch" style="--i:10">T</span><span class="ch" style="--i:11">H</span><span class="ch" style="--i:12">I</span><span class="ch" style="--i:13">U</span></span></span>
+      </h1>
+
+      <p class="hero__intro" data-bp="p.intro">I build <strong>complete software</strong> — the interface someone touches, and the routing, data and auth that make it hold. Backend roots in <strong>C# and .NET</strong>; today I ship across the stack, from React to edge workers and Postgres.</p>
+
+      <div class="hero__aside">
+        <button class="inspect-toggle" type="button" id="inspectBtn" aria-pressed="false" data-bp="button">
+          <span class="sw" aria-hidden="true"></span><span>Inspect this page</span>
+        </button>
+        <span class="label" id="lensHint">Move over the page — the lens shows its blueprint</span>
+      </div>
+
+      <div class="hero__actions" data-bp="div.actions">
+        <a class="btn btn--solid" href="#work">See the work
+          <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M7 2v10M3 8l4 4 4-4"/></svg></a>
+        <a class="btn" href="#bench">Open the Bench</a>
+        <span class="hero__hint">or press <span class="kbd"><span class="mod-key">Ctrl</span> K</span> anywhere</span>
+      </div>
+
+      <nav class="hero__index" aria-label="Main experiences" data-bp="nav.index">
+        <a href="#work"><span class="num">01</span><span class="t">Work</span><span class="d">Products and client builds, down to the decisions.</span></a>
+        <a href="#bench"><span class="num">02</span><span class="t">Bench</span><span class="d">Annotated code and a terminal that answers.</span></a>
+        <a href="#lab"><span class="num">03</span><span class="t">Lab</span><span class="d">Architecture you can trace, request by request.</span></a>
+        <a href="#signal"><span class="num">04</span><span class="t">Signal</span><span class="d">Technical range, with evidence attached.</span></a>
+      </nav>
+    </div>
+  </div>
+  <div class="bp" id="bp" aria-hidden="true"></div>
+  <div class="lens-ring" id="lensRing" aria-hidden="true"></div>
+  <div class="bp-xy" id="bpXY" aria-hidden="true"></div>
+</section>
+
+<!-- =============================================================== ABOUT -->
+<section class="section" id="about" data-path="about" aria-labelledby="about-title">
+  <div class="wrap">
+    <div class="s-head">
+      <div class="s-path label rv">/about</div>
+      <h2 id="about-title" class="sr-only">About</h2>
+    </div>
+    <div class="about__grid">
+      <p class="about__statement" id="statement">Most of what I’ve shipped lives below the interface — routing, authentication, data. I started in <em>C# and .NET</em>, writing backend services. Now I work across the whole stack and keep the backend habits: <em>name the failure modes</em>, keep the moving parts few, and make the system tell the truth about its own state.</p>
+      <dl class="facts rv">
+        <div><dt class="label">Roots</dt><dd>C# / .NET backend<small>Walure Capital · Nupat Technologies</small></dd></div>
+        <div><dt class="label">Now</dt><dd>Full stack<small>React · TypeScript · Workers · Postgres</small></dd></div>
+        <div><dt class="label">Studying</dt><dd>B.Sc. Software Engineering<small>Nile University of Nigeria</small></dd></div>
+        <div><dt class="label">Working from</dt><dd>Nigeria, remote<small>UTC+01:00 · flexible overlap</small></dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<!-- ================================================================ WORK -->
+<section class="section" id="work" data-path="work" aria-labelledby="work-title">
+  <div class="wrap">
+    <div class="s-head">
+      <div class="s-path label rv">01 — /work</div>
+      <h2 id="work-title"><span class="rv-line"><span>Selected work,</span></span><span class="rv-line"><span><span class="serif">opened up.</span></span></span></h2>
+      <p class="s-intro rv">Products I’m building and work for clients. Each opens into a dossier: the problem, the decisions and their trade-offs, what got built, and where it honestly stands.</p>
+    </div>
+    <div class="work-list">
+<!--WORK_ROWS-->
+    </div>
+    <div class="pieces">
+      <p class="label">Client websites</p>
+      <ul>
+<!--PIECES-->
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- =============================================================== BENCH -->
+<section class="section" id="bench" data-path="bench" aria-labelledby="bench-title">
+  <div class="wrap">
+    <div class="s-head">
+      <div class="s-path label rv">02 — /bench</div>
+      <h2 id="bench-title"><span class="rv-line"><span>The Bench.</span></span><span class="rv-line"><span><span class="serif">Read code with its margins.</span></span></span></h2>
+      <p class="s-intro rv">A workbench built for this site: code from the projects with notes beside the lines that matter, and a terminal that knows the whole portfolio. Try <span class="kbd">help</span>.</p>
+    </div>
+    <div class="bench-shell" id="benchShell">
+      <div class="bench" id="benchRoot" aria-label="The Bench — interactive workbench">
+        <div class="bench-boot" id="benchBoot">
+          <div>Loading the Bench…<br><noscript>The Bench needs JavaScript. Everything it shows is also in the Work section.</noscript></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================================================================= LAB -->
+<section class="section" id="lab" data-path="lab" aria-labelledby="lab-title">
+  <div class="wrap">
+    <div class="s-head">
+      <div class="s-path label rv">03 — /lab</div>
+      <h2 id="lab-title"><span class="rv-line"><span>Architecture Lab.</span></span><span class="rv-line"><span><span class="serif">Follow the request.</span></span></span></h2>
+      <p class="s-intro rv">Real systems, drawn as they are. Select any component to inspect it, trace a request step by step, or see where the key decisions sit. Planned parts are marked planned.</p>
+    </div>
+    <div class="lab" id="labRoot">
+      <div class="bench-boot" style="position:relative;min-height:560px"><div>Loading the Lab…</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================== SIGNAL -->
+<section class="section" id="signal" data-path="signal" aria-labelledby="signal-title">
+  <div class="wrap">
+    <div class="s-head">
+      <div class="s-path label rv">04 — /signal</div>
+      <h2 id="signal-title"><span class="rv-line"><span>Engineering signal.</span></span><span class="rv-line"><span><span class="serif">Evidence, not percentages.</span></span></span></h2>
+      <p class="s-intro rv">Every domain is a trace across the work. Peaks are places it shows up — tall where it’s core, short where it’s present. Select a domain, or hover a peak to see the proof.</p>
+    </div>
+    <div class="signal" id="signalRoot">
+      <div class="bench-boot" style="position:relative;min-height:420px;grid-column:1/-1"><div>Loading…</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================== RECORD -->
+<section class="section" id="record" data-path="record" aria-labelledby="record-title">
+  <div class="wrap">
+    <div class="s-head">
+      <div class="s-path label rv">05 — /record</div>
+      <h2 id="record-title"><span class="rv-line"><span>Backend past.</span></span><span class="rv-line"><span><span class="serif">Whole-system present.</span></span></span></h2>
+    </div>
+    <div class="record">
+      <div class="rec-row rv">
+        <span class="label"><b>Now</b></span>
+        <h3>Independent software engineer<small>Own products and client builds</small></h3>
+        <div>
+          <p>Building Syntap (NFC routing platform), Nuvela (fintech wallet), Tablelight (multi-tenant menu platform) and GoodStore (commerce + order backend); running REPEAT as a research system; and delivering client builds such as The Rock Guy TX, DAMIS and ISOBAT.</p>
+          <div class="tags"><span class="chip">Cloudflare Workers</span><span class="chip">D1</span><span class="chip">React</span><span class="chip">TypeScript</span><span class="chip">FastAPI</span></div>
+        </div>
+      </div>
+      <div class="rec-row rv">
+        <span class="label"><b>Studying</b> · since 2024</span>
+        <h3>B.Sc. Software Engineering<small>Nile University of Nigeria, Faculty of Computing</small></h3>
+        <div>
+          <p>Formal grounding alongside the work — including leading Agile delivery for a 12-person team building a student information system: backlog, sprint plans and reports, risk assessment.</p>
+        </div>
+      </div>
+      <div class="rec-row rv">
+        <span class="label"><b>Previously</b></span>
+        <h3>.NET Developer<small>Walure Capital · Nupat Technologies</small></h3>
+        <div>
+          <p>Backend development in C# and .NET. It’s where the habits come from: thinking in services and data first, and treating the interface as the last mile of a system rather than the whole of it.</p>
+          <div class="tags"><span class="chip">C#</span><span class="chip">.NET</span><span class="chip">APIs</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========================================================== PRINCIPLES -->
+<section class="section" id="principles" data-path="principles" aria-labelledby="principles-title">
+  <div class="wrap">
+    <div class="s-head">
+      <div class="s-path label rv">06 — /principles</div>
+      <h2 id="principles-title"><span class="rv-line"><span>How I work,</span></span><span class="rv-line"><span><span class="serif">with receipts.</span></span></span></h2>
+      <p class="s-intro rv">Not slogans. Each one is a decision I made in a real project — follow the link to see it.</p>
+    </div>
+    <ol class="principles">
+      <li class="pr rv"><span class="pr-n">01</span><h3>Put an indirection where things will change.</h3><p>Syntap’s chips store a route, not a Google link — so a printed stand outlives a changed destination. <a href="#work-syntap" data-dossier="syntap">Syntap →</a></p></li>
+      <li class="pr rv"><span class="pr-n">02</span><h3>Respect the platform’s real limits.</h3><p>Workers cap PBKDF2 at 100,000 iterations and throw above it. The fix capped the cost and made verification fail closed instead of crash. <button class="link-u" type="button" data-bench-open="projects/syntap/password.js" style="color:var(--text)">Read the code →</button></p></li>
+      <li class="pr rv"><span class="pr-n">03</span><h3>The server decides what things cost.</h3><p>GoodStore pages display prices; the order API returns the totals that count. The browser is never the source of truth. <a href="#work-goodstore" data-dossier="goodstore">GoodStore →</a></p></li>
+      <li class="pr rv"><span class="pr-n">04</span><h3>Scope is a design decision.</h3><p>The Rock Guy TX gets a site and a simple content admin — no delivery tracking, no contractor portal. Every feature left out is one the client never has to maintain. <a href="#work-rockguy" data-dossier="rockguy">The Rock Guy TX →</a></p></li>
+      <li class="pr rv"><span class="pr-n">05</span><h3>Trust is a workflow, not a checkbox.</h3><p>Nuvela moves demo money only, and an account becomes verified only after a person compares a live video with the uploaded ID. <a href="#work-nuvela" data-dossier="nuvela">Nuvela →</a></p></li>
+      <li class="pr rv"><span class="pr-n">06</span><h3>Write down what’s still broken.</h3><p>GoodStore shipped with notes listing missing idempotency, rate limiting and a permissive CORS fallback. Known risks are cheaper than hidden ones. <button class="link-u" type="button" data-bench-open="projects/goodstore/LAUNCH_NOTES.md" style="color:var(--text)">Read the notes →</button></p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- ============================================================= CONTACT -->
+<section class="section contact" id="contact" data-path="contact" aria-labelledby="contact-title">
+  <div class="wrap">
+    <div class="s-head">
+      <div class="s-path label rv">07 — /contact</div>
+      <h2 id="contact-title"><span class="rv-line"><span>If it has to work,</span></span><span class="rv-line"><span><span class="serif">let’s talk.</span></span></span></h2>
+    </div>
+    <a class="contact__big rv" href="mailto:bjmustapha48@gmail.com"><span>bjmustapha48@gmail.com</span></a>
+    <div class="contact__row rv">
+      <button class="btn" type="button" data-copy="bjmustapha48@gmail.com">
+        <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><rect x="4.5" y="4.5" width="8" height="8" rx="1.5"/><path d="M9.5 4.5V3A1.5 1.5 0 0 0 8 1.5H3A1.5 1.5 0 0 0 1.5 3v5A1.5 1.5 0 0 0 3 9.5h1.5"/></svg>Copy email</button>
+      <a class="btn" href="https://github.com/bolaji0" target="_blank" rel="noopener">GitHub ↗</a>
+      <a class="btn" href="https://ng.linkedin.com/in/mustapha-fathiu-7a85a422b" target="_blank" rel="noopener">LinkedIn ↗</a>
+    </div>
+    <div class="contact__grid">
+      <div class="contact__note rv">
+        <p class="label">Good fits</p>
+        <p>Remote engineering roles. Products that need a backend as carefully made as the front. Existing systems that need someone to read them, fix them and write down what they found.</p>
+        <p>Based in Nigeria (UTC+1): easy overlap with Europe, and I adjust to US hours.</p>
+      </div>
+      <form class="composer rv" id="composer" action="__FORM_ACTION__" method="POST">
+        <div class="composer__head"><span class="label">Send a message</span><span class="label">→ straight to my inbox</span></div>
+        <input type="hidden" name="_subject" value="New message from fathiu.com">
+        <input type="hidden" name="_template" value="table">
+        <input type="hidden" name="_next" value="https://fathiu.com/#thanks">
+        <input type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" style="display:none">
+        <label><span class="label">Your name</span><input name="name" autocomplete="name" required></label>
+        <label><span class="label">Your email</span><input name="email" type="email" autocomplete="email" required></label>
+        <label><span class="label">What’s this about?</span>
+          <select name="topic">
+            <option>A role on your team</option>
+            <option>A product to build</option>
+            <option>An existing system that needs work</option>
+            <option>Something else</option>
+          </select>
+        </label>
+        <label><span class="label">Message</span><textarea name="message" rows="4" required placeholder="What are you building, and what does done look like?"></textarea></label>
+        <div class="composer__foot">
+          <small>Sent through FormSubmit to my inbox. I reply from my own address.</small>
+          <button class="btn btn--solid" type="submit">Send message →</button>
+        </div>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot__grid">
+      <div>
+        <div class="foot__mark" aria-hidden="true">MF<i>/</i></div>
+        <p class="muted" style="margin-top:18px;max-width:40ch">Mustapha Fathiu — software engineer. Hand-built with HTML, CSS and plain JavaScript modules. No framework, no tracking, no cookies.</p>
+      </div>
+      <section class="runtime" aria-labelledby="rt-title">
+        <div class="runtime__head"><span class="label" id="rt-title"><b>This page, measured</b></span><span class="label" id="rtLive">live</span></div>
+        <dl id="runtime">
+          <div><dt>DOM ready</dt><dd data-rt="dcl">—</dd></div>
+          <div><dt>Fully loaded</dt><dd data-rt="load">—</dd></div>
+          <div><dt>Transferred</dt><dd data-rt="bytes">—</dd></div>
+          <div><dt>Requests</dt><dd data-rt="req">—</dd></div>
+          <div><dt>DOM nodes</dt><dd data-rt="nodes">—</dd></div>
+          <div><dt>Frame rate</dt><dd data-rt="fps">—</dd></div>
+        </dl>
+        <p class="runtime__note">Read from your browser’s Performance API — not hard-coded. Build <span class="mono" id="buildId"><!--BUILD_ID--></span>.</p>
+      </section>
+    </div>
+    <div class="foot__base">
+      <span>© <span id="year">2026</span> Mustapha Fathiu</span>
+      <span><button class="link-u" type="button" id="motionBtn">Reduce motion: off</button></span>
+      <span><a href="#index" class="link-u">Back to top ↑</a></span>
+    </div>
+  </div>
+</footer>
+
+<dialog class="palette" id="palette" aria-label="Command palette">
+  <div class="palette__box" role="combobox" aria-expanded="true" aria-haspopup="listbox" aria-owns="paletteList">
+    <div class="palette__top">
+      <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><circle cx="7" cy="7" r="4.5"/><path d="m10.5 10.5 3.5 3.5"/></svg>
+      <input class="palette__input" id="paletteInput" type="text" placeholder="Jump to a section, project, file or action…" aria-autocomplete="list" aria-controls="paletteList" autocomplete="off" spellcheck="false">
+      <span class="kbd">esc</span>
+    </div>
+    <div class="palette__list" id="paletteList" role="listbox" aria-label="Results"></div>
+    <div class="palette__foot"><span>↑↓ move</span><span>↵ open</span><span>esc close</span></div>
+  </div>
+</dialog>
+
+<dialog class="dossier" id="dossier" aria-labelledby="dosName"></dialog>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<!--JS-->
+</body>
+</html>
